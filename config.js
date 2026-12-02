@@ -58,24 +58,24 @@ window.CAFE_CONFIG = {
     },
     {
       "name": "오미자 아이스티",
+      "temp": "ICE",
       "price": 3000
     },
     {
       "name": "매실 아이스티",
-      "price": 3000
-    },
-    {
-      "name": "복숭아 아이스티",
+      "temp": "ICE",
       "price": 3000
     },
     {
       "name": "핫초코",
+      "temp": "HOT",
       "price": 3300
     },
     {
       "name": "모히또",
+      "temp": "ICE",
       "price": 3300
     }
   ],
-  "roster": "A0:w+XlGL34oOGkZT4Q82p46o4lUXP/xcXogpCLz2E1JYaXNu0q83xhFANbfyWYn07J5OluMrlWWK18lowigM1xTPidw+OoQkYnR+pSlxbFK0JqF1xpoZr3yLVJGeAPgIAtZItNi/9TizJsXGZD94u9rC6DfZCn3KBTX9wQe/9lNnyWmEOyq7CYQL/PajTOr/m/R1pxyey8YJCWYg3JLPKgZyBS2kr3LzhWAIFBfdyywMBD9Z7RhrtEYZn7/Wce1OZRqkVtyMM34YhJCDuh+B1iE0ONz3+RgNkEjaJyHGDGF7RZUnE/Q3xGjjHGWTkaM4Ai0CeefN6cTMYZow7Vzj/Skt58PQl6s4oR6ZDP9/cDXR+V/0bVwpLE/FnZoWS9eFbXFLMh7Er8xsJ5uggmIQKy9vxKxCNLL0QlJBDed09/km2rvsX9wCmmTYFYqojxOhyK7AcXLd5eDq+debqoW4bntYO5f65bQhgLey3qQWkp0dmK+9X3gs+FctgXTdHv22W/lARjV3z00qpYZ7+aON1+1hbbIbUWkA+qtOmxPo2Zx92koLAaYqAiopWWTJpb3k7MkTVpcFhF6nVH454Gq212+gcnN1PUkHaAROBSaGHUA7oCvdXNDT+o7chwfNiEQKcEYNYVKRZ6ta5STBvV3gfcC1BTuJudFTjK5K/YgvioN6D9t+kvS8Mz/qPB5x6kqCY0Stk3BqIMq0XSkStphMwZhaITl1j2B+2xGSNrKHG8wxcFEARog2Ripwp6gk7USDHdwc7xvohmAQ1oHHaH2KJmIQM="
+  "roster": "A0:yExl4eVEcbd1SmpP645Tjb44hXReCkf/7XTHXWsKR3yvztvTrQmfR13tqq4GK4sAvZ5U3uRfM+XHz45qfPWfPphA10irob57Te9GmFl1AgrU3zjp5xBraVIyxtl5XCC2n2cNXDZeTMTGLIVdorIRAIXAYv5SIyMXAVGJ/hMRgqlAHJyUqGZfmN/6lGQbQfXRFbjl/NzdpcsLqHyVJBB7TABnBnKdC4Vb9qyt3VHdv5WPu/MnzJtenWhUwgxdWkitdamxMO95m4MvbxTPEiuKl+hMaUoIRcRWiCHkC4zeIpdTR1haK3YMewh05JUjkpPxpEgFW4bF1iA7dWPiPuFv3dyJBWDI9MnJmD7gGAkKjuRlnpXcJhcon+y9rfxB9gIC4NN19y6CNqeqKskRehUGpRX9qZo1HF3KwyallMaYO3Pb+alFWLRhFDfQdHxXAzptrIkLW7qyomgATRb2iLRY2hSOr0Ck48FXk6S4EecmBzeSQiScUCk1MtmHLzkNj2/DZIQov6rdDeO0GSwjSj8V0QEPivGRAqo1DHroU8QQlVFB0fgASzM/PTyFEyu7INu1SR7ao3BC+fTEY3wUxXDvOVsqOQepiWWOl+wr8bt88RyLoUx3OpC13SDMtusH11Hs37ErdUW3VmRq0exB+Fd4Q+2W9MArtMNTXyV6x6Vo4wWruZSO1PVLAePFmEZe9gRX51qBLJ3UFvXVNnK+YxMz9iq+JyXRvci+5ej8puUxezZCfrK6xUQOZ3RuPC/BabROC0K6hxxd7DH12nUyEOqQzhk="
 };
