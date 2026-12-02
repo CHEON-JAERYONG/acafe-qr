@@ -49,7 +49,7 @@ window.CAFE_CONFIG = {
     {
       "name": "라떼",
       "temp": "HOT",
-      "price": 1500
+      "price": 3000
     },
     {
       "name": "라떼",
@@ -77,5 +77,12 @@ window.CAFE_CONFIG = {
       "price": 3300
     }
   ],
-  "roster": "A0:yExl4eVEcbd1SmpP645Tjb44hXReCkf/7XTHXWsKR3yvztvTrQmfR13tqq4GK4sAvZ5U3uRfM+XHz45qfPWfPphA10irob57Te9GmFl1AgrU3zjp5xBraVIyxtl5XCC2n2cNXDZeTMTGLIVdorIRAIXAYv5SIyMXAVGJ/hMRgqlAHJyUqGZfmN/6lGQbQfXRFbjl/NzdpcsLqHyVJBB7TABnBnKdC4Vb9qyt3VHdv5WPu/MnzJtenWhUwgxdWkitdamxMO95m4MvbxTPEiuKl+hMaUoIRcRWiCHkC4zeIpdTR1haK3YMewh05JUjkpPxpEgFW4bF1iA7dWPiPuFv3dyJBWDI9MnJmD7gGAkKjuRlnpXcJhcon+y9rfxB9gIC4NN19y6CNqeqKskRehUGpRX9qZo1HF3KwyallMaYO3Pb+alFWLRhFDfQdHxXAzptrIkLW7qyomgATRb2iLRY2hSOr0Ck48FXk6S4EecmBzeSQiScUCk1MtmHLzkNj2/DZIQov6rdDeO0GSwjSj8V0QEPivGRAqo1DHroU8QQlVFB0fgASzM/PTyFEyu7INu1SR7ao3BC+fTEY3wUxXDvOVsqOQepiWWOl+wr8bt88RyLoUx3OpC13SDMtusH11Hs37ErdUW3VmRq0exB+Fd4Q+2W9MArtMNTXyV6x6Vo4wWruZSO1PVLAePFmEZe9gRX51qBLJ3UFvXVNnK+YxMz9iq+JyXRvci+5ej8puUxezZCfrK6xUQOZ3RuPC/BabROC0K6hxxd7DH12nUyEOqQzhk="
+  "priceFix": [
+    {
+      "menu": "라떼 HOT",
+      "from": 1500,
+      "to": 3000
+    }
+  ],
+  "roster": "A0:jA3ubgZk44GvAkvJWyLdV5D79Gi4oF8Yo2pZoXtF3tje4q6KEnlQQxDMjqOmHETTVnH7bQs5HfRF2dRGDyFtgjtZJUeKPf8TVSptaiWDvjH7EZnjKHo0kpb9FppHiXdBXz8GbSIz5fQP7kJsXBSpiDcOMxoxQHHW9xiU2MXDAV4PGCiXyO2Js01qXjM3z0AFg4NcYmTivg8e6VhsIhTZFcIladCCbbeC+qwkn+Hc7/enKP1svI8TbjYQfRwINz2LnwURwRs9LAN1XoqnHgWd48fuFIWjtd25JYgjqkKX3bP2dHnFQiLPGojBg2uE5WPUO/sZ4S1uiF6QyC/TUGMlm4fPrnSpbkUgH9MJOLpNrD4QZkcF9lXmdKZ4d7v0WFBHHQN1NN6Z/6bR39maUsUs7MMJAf4A1pMnNqXlBo45YyWIXD9idRF0o9pctLZKfsbinpcI5keMlscQiaUWnPc16r0SBQEWMIGIQ/XHykm2hMRowt/e6jcIfpRn/VjHntuY+UrZ6Urum8VGaz/lAXH0r6mLGnSgpZ9pAIOyq+rv34iyxP1XFPPbEYS4G3IzMsYk5Wj26uhGNdbJKZajYzWoiIKuezY0ZdvuwK/kQNdbvq3u8vz1qsThcWwTOnN+ASIoFmlsR4Q/uvSQaFHp+YJOq0aydSP0QOnWdc2SCZ87hxg/Bo3tfkFmVLQw4kQHhSMfU0ZIpyJ70sEFT4qOs7GDCDY58MYNYFKbHTGiDyILd93ZWhYsxLnEw6dMQFdQtxecFL5ZbAhd2CsgJE8Z6BBOVrg="
 };
